@@ -10,16 +10,15 @@
 </summary>
 
 <bloquote>
-This chapter must provide a good overview of the Web API that your group is going to develop during the course. You should not focus in implementation aspects such as database structure,  interfaces or the request/responses formats. We recommend that you look into existing APIs (see Related work below) before writing the description for your own API.
 
-In this Chapter you must describe JUST the RESTful API, NOT THE CLIENT. Remember that client and Web API should be totally decoupled.
+The Training Manager API can be used to manage different Trainings user have completed, and Training he/she should attend to. Training can be for example some course at university or online course.
 
-<h3>Chapter GOALS:</h3>
-<ol>
-<li> Understand what is an API</li>
-<li>Describe the project topic API</li>
-<li>Describe how the API will be used in the project</li>
-</ol>
+Training Manager API can be used by to classes of users: Trainees and Course admins. Trainees can use API to check training information and deadlines, and Course admins can check who has completed the trainings and add new trainings.
+
+Training Manager API is REST style api.
+
+This version of Training Manager API does not include user management (adding/modifying users), only demo users of both Trainee and Admin user are included.
+
 </bloquote>
 
 </details>
