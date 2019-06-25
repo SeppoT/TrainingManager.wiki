@@ -90,6 +90,8 @@ The Training Manager API can be used to manage different Trainings user have com
 
 Training Manager API can be used by to classes of users: Trainees and Course admins. Trainees can use API to check training information and deadlines, and Course admins can check who has completed the trainings and add new trainings.
 
+API can be used to gather trainings from several different origins to one place, so it will be useful for keeping track of your training progress overall. Admins from different organizations only see the trainings and progress of trainees of their own organization.
+
 Training Manager API is REST style api.
 
 This version of Training Manager API does not include user management (adding/modifying users), only demo users of both Trainee and Admin user are included.
