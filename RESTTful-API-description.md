@@ -196,13 +196,6 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 <bloquote>
 
-Example REST API, similar style of API will be used in Training Manager:
-
-https://untappd.com/api/
-
-Client using this API:
-
-https://untappd.com/
 
 
 </bloquote>
@@ -231,6 +224,15 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 ---
 
+Blackboard Learn API:
+
+The Blackboard Learn API allows developers to manage announcements, courses, content, course memberships, course grades.
+
+https://developer.blackboard.com/portal/displayApi
+
+Style: REST api
+Supported Request Formats: JSON, URI Query String/CRUD
+Supported Response Formats: JSON
 
 
 :pencil2: *Write here your text*
