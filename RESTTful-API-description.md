@@ -231,11 +231,25 @@ The Blackboard Learn API allows developers to manage announcements, courses, con
 https://developer.blackboard.com/portal/displayApi
 
 Style: REST api
+
 Supported Request Formats: JSON, URI Query String/CRUD
+
 Supported Response Formats: JSON
 
+Authentication Model: OAuth 2
+
+Client that uses this API: https://www.blackboardopenlms.com/
 
 :pencil2: *Write here your text*
+
+Moodle API:
+
+Moodle offers APIs for LMS intergration such as Access, Data manipulation, and Navigation API.
+
+https://docs.moodle.org/dev/Web_service_API_functions
+
+Style: XML / json api
+
 
 
 
