@@ -142,6 +142,11 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 ![](https://github.com/SeppoT/TrainingManager/blob/master/mainconcepts.png)
 
+API allows trainee users (students) to list trainings (courses). API also allows users to open trainings, and display the contents of the training. Training is resource that return it's contents in json format and can include other media such as pictures.
+
+Admin users (teachers and other course admins) can add and modify trainee users, and create and modify the trainings. Admin users also can list and open trainings.
+
+
 :pencil2: *Write here your text and draw the diagram*
 
 
