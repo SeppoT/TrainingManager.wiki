@@ -281,7 +281,7 @@ Style: XML / json api
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|ALL|Seppo Torniainen|| 
 |||| 
 |||| 
 |||| 
