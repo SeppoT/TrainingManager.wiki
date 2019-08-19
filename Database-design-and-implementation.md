@@ -115,6 +115,33 @@ You can get a maximum of 3 points after completing this section.
 ||||||| 
 ||||||| 
 
+Table User:
+
+isAdmin (default=false): is this user CourseAdminUser ( used in UI to display admin menus )
+
+Table CourseUserRelation:
+
+canModify  (default=false): can this user modify this course
+courseCompletionScore and Date: when course is completed and with what score (default score is 0 when course is not completed)
+
+Table TrainingCourse:
+
+startdate, enddate: when course is available for users
+coursedatajson: information about the course, can be in html format inside json
+
+Table CourseMedia:
+
+url: resource url
+type: resource type (image,video etc.)
+
+
+
+
+
+
+
+
+
 ![](https://github.com/SeppoT/TrainingManager/blob/master/Annotation%202019-08-19%20175828.png)
 
 
