@@ -115,6 +115,9 @@ You can get a maximum of 3 points after completing this section.
 ||||||| 
 ||||||| 
 
+![](https://github.com/SeppoT/TrainingManager/blob/master/Annotation%202019-08-19%20175828.png)
+
+
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
 ## Database implementation
