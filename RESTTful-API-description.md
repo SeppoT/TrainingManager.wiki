@@ -199,11 +199,12 @@ Client 2: Web based admin client
 This client can be used to add and modify training information.
 Can also be used to add and modify users.
 
-Client 3: API to get list of trainings for LMS integration
+Client 3: client that get list of trainings for LMS integration
 
-This api returns list of available training and can be called by LMS(learning management) software.
+This api returns list of available trainings and can be called by LMS(learning management) software.
 
 Client 4: Full web client (usable with desktop or mobile)
+
 Client that uses all the functions of the API for trainee and admin users.
 
 
