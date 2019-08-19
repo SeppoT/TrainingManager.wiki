@@ -145,6 +145,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 API allows trainee users (students) to list trainings (courses). API also allows users to open trainings, and display the contents of the training. Training is resource that return it's contents in json format and can include other media such as pictures.
 
 Admin users (teachers and other course admins) can add and modify trainee users, and create and modify the trainings. Admin users also can list and open trainings.
+Only admin users can add new users, so they need to send the account information to trainees after account creation.
 
 
 :pencil2: *Write here your text and draw the diagram*
@@ -186,6 +187,24 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 ---
 
+Example clients for API:
+
+Client 1: Android app client
+
+Client for trainee users to open list of available trainings and check their progress in the trainings.
+This client can't be used to add or modify trainings or users.
+
+Client 2: Web based admin client
+
+This client can be used to add and modify training information.
+Can also be used to add and modify users.
+
+Client 3: API to get list of trainings for LMS integration
+
+This api returns list of available training and can be called by LMS(learning management) software.
+
+Client 4: Full web client (usable with desktop or mobile)
+Client that uses all the functions of the API for trainee and admin users.
 
 
 :pencil2: *Write here your text*
