@@ -169,8 +169,8 @@ ___
 |/api/users/ | get list of all users | - | - | add new user | - | 
 |/api/users/< id >/ | get user | edit user| - | - | delete user |  
 |/api/trainingcourses/ | get list of all courses |- | - | add new course | - |  
-|/api/trainingcourses/<course>/ | get course | edit course | - | - | delete course | 
-|/api/trainingcourses/<course>/medias/ | get all media items linked to course | - | - | add media item to course | - |  
+|/api/trainingcourses/< course >/ | get course | edit course | - | - | delete course | 
+|/api/trainingcourses/< course >/medias/ | get all media items linked to course | - | - | add media item to course | - |  
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
