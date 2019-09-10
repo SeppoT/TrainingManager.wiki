@@ -295,12 +295,15 @@ You can get a maximum of 8 points in this section:
 All the resources of the API have url address that can be used to get, edit and delete the data.
 Users can be listed and added with usercollection address, and invidual users can be fetched and modified with user address with their id. Id is unique created be the database, but resources could also have another id to be used in the address for more understandable address.
 
+Uniform interface used by Resource url addressed use normal http methods (GET, POST, PUT  , DELETE) to access and modify the data. API returns normal return codes such as 200 ( OK ) and 404 ( not found ) to return information to api user.
+
+
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| All | Seppo Torniainen || 
 |||| 
 |||| 
 |||| 
