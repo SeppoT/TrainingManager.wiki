@@ -117,8 +117,11 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|UserCollection      | /api/users/             | List all users / add user                 |
+|UserItem      | /api/users/<id>/            | Get user with id / edit user / delete user       |
+|TrainingCourseCollection  | /api/trainingcourses/ | List all training courses / add course |
+|TrainingCourseItem | /api/trainingcourses/<course>/ | get course with id <course>  / edit course / delete course |
+|CourseMediaCollection | /api/trainingcourses/<course>/medias/ | get all media items (such as images) linked to course |
 
 
 :pencil2: *Draw here your state machine diagram*
