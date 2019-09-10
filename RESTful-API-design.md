@@ -166,11 +166,11 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|/api/users/ | get list of all users | - | - | - | add new user | - | 
+|/api/users/< id >/ ||||||  
+|/api/trainingcourses/ ||||||  
+|/api/trainingcourses/<course>/ |||||| 
+|/api/coursemedia/<id>/ ||||||  
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
