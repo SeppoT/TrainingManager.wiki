@@ -293,9 +293,10 @@ You can get a maximum of 8 points in this section:
 
 ---
 
-
-
 :pencil2: *Write here your text*
+
+All the resources of the API have url address that can be used to get, edit and delete the data.
+Users can be listed and added with usercollection address, and invidual users can be fetched and modified with user address with their id. Id is unique created be the database, but resources could also have another id to be used in the address for more understandable address.
 
 
 
