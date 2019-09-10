@@ -166,7 +166,7 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|/api/users/ | get list of all users | - | - | - | add new user | - | 
+|/api/users/ | get list of all users | - | - | add new user | - | 
 |/api/users/< id >/ ||||||  
 |/api/trainingcourses/ ||||||  
 |/api/trainingcourses/<course>/ |||||| 
