@@ -122,7 +122,7 @@ You can get a maximum of 2.5 points after completing this section.
 |TrainingCourseCollection  | /api/trainingcourses/ | List all training courses / add course |
 |TrainingCourseItem | /api/trainingcourses/<course>/ | get course with id <course>  / edit course / delete course |
 |CourseMediaCollection | /api/trainingcourses/<course>/medias/ | get all media items (such as images) linked to course |
-
+|UserHistory | /api/userhistory/<id> | get course completion history for user with id (not implemented)
 
 :pencil2: *Draw here your state machine diagram*
 
