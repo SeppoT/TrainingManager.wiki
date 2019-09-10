@@ -297,6 +297,9 @@ Users can be listed and added with usercollection address, and invidual users ca
 
 Uniform interface used by Resource url addressed use normal http methods (GET, POST, PUT  , DELETE) to access and modify the data. API returns normal return codes such as 200 ( OK ) and 404 ( not found ) to return information to api user.
 
+Each course has list of media items (such as images) connected to it. Same media item can be connected to several courses.
+Course also has information of users that are the course participants.
+
 
 
 
