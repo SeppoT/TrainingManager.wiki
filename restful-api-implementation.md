@@ -76,7 +76,13 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: *Write here your text*
 
+Implemented resources :
 
+UserCollection , UserItem , TrainingCourseCollection , TrainingCourseItem , MediaItem , CourseMediaCollection
+
+Not implemented resources :
+
+User history, list of courses user is participating , user management controls , login controls
 
 ## Resources implementation
 <details>
