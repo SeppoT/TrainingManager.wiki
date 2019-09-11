@@ -300,7 +300,7 @@ Uniform interface used by Resource url addressed use normal http methods (GET, P
 Each course has list of media items (such as images) connected to it. Same media item can be connected to several courses.
 Course also has information of users that are the course participants.
 
-
+Server implementation is stateless, and resources have controls with links to other possible resources ( such as url to user collection from user item).
 
 
 ## Resources allocation
