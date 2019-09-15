@@ -128,10 +128,12 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 
-https://github.com/SeppoT/TrainingManager/blob/master/trainingmanager%20client%20ui.png
+![](https://github.com/SeppoT/TrainingManager/blob/master/trainingmanager%20client%20ui.png)
 
 User management is done with API /api/users/ resource
+
 Course and media management are done with API /api/trainingcourses/ and /api/trainingcourses/< course >/medias/ resources
+
 Course history and login functionality are not implemented in api or client
 
 
