@@ -293,10 +293,14 @@ Back controls are marked with arrows.
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
+![](https://github.com/SeppoT/TrainingManager/blob/master/trainmanagerscreen1.png)
+
+![](https://github.com/SeppoT/TrainingManager/blob/master/trainingmanagerscreen2.png)
+
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| All| Seppo Torniainen|| 
 |||| 
 |||| 
 |||| 
