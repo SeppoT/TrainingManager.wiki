@@ -210,6 +210,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
+![](https://github.com/SeppoT/TrainingManager/blob/master/trainingmanagerscreenworkflow.png)
+
+Main screen has user list, which would be current user home screen after login system implementation.
+
+Back controls are marked with arrows.
+
+
 ## Client implementation
 
 ---
