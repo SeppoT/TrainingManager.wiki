@@ -83,7 +83,9 @@ Client also displays list of users, and courses linked to selected user.
 Courses can be opened from the list, and client gets course contents and linked media items using the API.
 For demonstration purposes, client has notification area that displays how the API is used and other messages about the client status.
 
+Client also has ability to delete test database contents through API (this is for demonstration only, should be removed from real API)
 
+Client can delete selected used, other user management such as login and admin user functionality is not implemented.
 
 
 
