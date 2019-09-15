@@ -77,6 +77,16 @@ You can get a maximum of 1.0 points in this section:
 
 ---
 
+This client is used to demonstrate TrainingManager Api functions.
+Client has functions to create test users, courses and media resources using the API.
+Client also displays list of users, and courses linked to selected user. 
+Courses can be opened from the list, and client gets course contents and linked media items using the API.
+For demonstration purposes, client has notification area that displays how the API is used and other messages about the client status.
+
+
+
+
+
 ### Functional requirements
 
 ---
