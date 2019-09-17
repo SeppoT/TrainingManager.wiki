@@ -1,7 +1,3 @@
-# Important information for Deadline 2
-
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 2** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
 
 ---
 <details>
@@ -273,7 +269,7 @@ In this section you can get a maximum of 3.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| All| Seppo Torniainen|| 
 |||| 
 |||| 
 |||| 
