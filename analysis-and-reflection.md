@@ -107,18 +107,6 @@ Future work for client:
 - Remove test features ( such as create test data button and notification area )
 
 
-
-
-
-
-
-
-
-
-
-
-
-
 ## Lessons learnt
 
 ---
@@ -152,9 +140,17 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-
 :pencil2: *Write here your text*
+
+Lessons learned:
+
+- Should have picked more interesting topic for the project work. This application could be useful but not very interesting.
+
+- Noticed that app could also call external apis for extra points. This could have been easily implemented but I did not notice it before end.
+
+- Spent lots of time completing course exercises. They were useful but could have started creating project work earlier.
+
+- Learned several new tools and techniques ( such as pytest, sqlalchemy, apiary ). These will useful in the future.
 
 
 
