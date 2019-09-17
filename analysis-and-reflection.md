@@ -88,9 +88,25 @@ Future work for API / server:
 
 - Api for users to check their course history and details ( when they completed course, course score, when they should repeated it etc. )
 
-
+- Several userlevels for users ( such as user that can create admin users )
 
 - Remove test features ( such as delete database content api )
+
+Future work for client:
+
+- Login page and other login features
+
+- User home page ( needs login features, now all users all listed )
+
+- User history page 
+
+- Course and user management page for admins
+
+- Better use of @controls from json , now several navigation elements don't use these. Also api url addresses are hardcoded in client, not read from /api/ root json
+
+- Remove test features ( such as create test data button and notification area )
+
+
 
 
 
