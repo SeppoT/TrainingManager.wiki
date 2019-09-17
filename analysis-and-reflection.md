@@ -187,11 +187,12 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-
-
 :pencil2: *Write here your text*
 
+Because this was first real project I used Python, it took some time to get used to it. Also using database with sqlalchemy and testing with pytest were new to me, so it took longer than expected to complete the project work.
+Because of this I needed to cut some planned features.
 
+Hardest part of the project was to make many-to-many relationship work with sqlalchemy, it was not clear how it worked at first.
 
 ## Comments about the course
 
