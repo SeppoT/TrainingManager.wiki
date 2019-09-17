@@ -86,7 +86,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: *Write here your description*
 
-The Training Manager API can be used to manage different Trainings user have completed, and Training he/she should attend to. Training can be for example some course at university or online course.
+The Training Manager API can be used to manage different courses / trainings user have completed, and courses / trainings he/she should attend to. Course / training can be for example some course at university, online course or first-aid course that needs to be repeated yearly.
 
 Training Manager API can be used by to classes of users: Trainees and Course admins. Trainees can use API to check training information and deadlines, and Course admins can check who has completed the trainings and add new trainings.
 
@@ -94,7 +94,7 @@ API can be used to gather trainings from several different origins to one place,
 
 Training Manager API is REST style api.
 
-This version of Training Manager API does not include user management (adding/modifying users), only demo users of both Trainee and Admin user are included.
+This version of Training Manager API does not include full user management , only demo users of both Trainee and Admin user are included.
 
 ## Main concepts and relations
 ---
