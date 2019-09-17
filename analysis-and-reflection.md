@@ -194,6 +194,9 @@ Because of this I needed to cut some planned features.
 
 Hardest part of the project was to make many-to-many relationship work with sqlalchemy, it was not clear how it worked at first.
 
+Because I did this project alone during the summer, could not learn about the project work. This was not an issue for me, because I have done projects in other courses and work already. There was just lots to do for one person this way.
+
+
 ## Comments about the course
 
 ---
@@ -229,6 +232,17 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+
+- Exercises were good, difficult enough and learned a lot from them.
+
+- Project schedule for summer version of the course was not very clear.
+
+- There's maybe too much to do for the course, easy to miss something. Could be easier with 4 people of course.
+
+- Suggested hypermedia type (MASON) was not documented very well, and last time it was updated was 4 years ago. Maybe there is something newer that could be used.
+
+- Could not attend to any meeting because of the summer holidays, but information about the course was quite clearly presented.
+
 
 # Project management
 ---
@@ -268,7 +282,7 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| ALL | Seppo Torniainen || 
 |||| 
 |||| 
 |||| 
