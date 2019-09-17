@@ -70,9 +70,36 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 ---
 
-
-
 :pencil2: *Write here your text*
+
+This version of the api and client are only for demonstration. Several different areas should be completed and improved before this app could be useful.
+
+Future work for API / server:
+
+- Real database and server (such as mysql and apache+wsgi)
+
+- Login/authentication features
+
+- Api for admins to modify courses and users
+
+- get/put/post apis for all fields in database ( now only few are implemented, rest would be implemented the same way )
+
+- Ability to open the real course / training ( course could be at external source )
+
+- Api for users to check their course history and details ( when they completed course, course score, when they should repeated it etc. )
+
+
+
+- Remove test features ( such as delete database content api )
+
+
+
+
+
+
+
+
+
 
 
 
