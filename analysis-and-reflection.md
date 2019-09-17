@@ -243,7 +243,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 - Could not attend to any meeting because of the summer holidays, but information about the course was quite clearly presented.
 
-
+- Course registration form at the first page of course lovelace did not work
 # Project management
 ---
 <details>
